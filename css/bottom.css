@@ -1,0 +1,42 @@
+.footer-row-1,.footer-row-2{width:100%;background-color:#cce4f7;padding:0 0 50px 0;}
+.footer-row-1,.foot-col-con,.footer-row-2,.footer-row-3,.cus-reviews,.foot-short-para,.reviews-col,.how-order,.order-col,.support-sec{height:auto;overflow:hidden;}
+.footer-col-1,.footer-col-2,.footer-col-3,.footer-col-4{width:25%;float:left;}
+.foot-col-con{width:90%;float:left;}
+.foot-hd{font-size:24px;font-weight:700;color:#000;margin:50px 0 0 0;}
+.foot-col-con ul{list-style-type:none;margin:25px 0 0 0;padding:0;}
+.foot-col-con ul li{font-size:16px;color:#000;margin:8px 0 0 0;font-weight:400;}
+.foot-col-con ul li a{color:#000;text-decoration:none;}
+.foot-col-con ul li a:hover{color:#00a651;}
+.foot-txt{font-size:16px;font-weight:400;color:#000;margin:25px 0 0 0;line-height:22px;}
+.full-wide{width:100%;height:auto;margin:15px 0 0 0;}
+.subs-input{padding:8px 12px;font-size:16px;border:none;outline:none;margin:15px 0;width:85%;border-radius:5px;font-weight:400;background-color:#e8e8e8;}
+.subs-input:focus{background-color:#fff;}
+.foot-call{font-size:22px;font-weight:400;}
+.foot-call:hover{color:#00a651;}
+.wat-icon{width:125px;height:43px;margin:15px 0 0 0;}
+.social-foot-icons{margin:0;text-align:center;}
+.social-foot-icons img{margin:0 8px;}
+.footer-row-3{width:100%;background-color:#144679;color:#fff;text-align:center;font-size:16px;font-weight:400;line-height:22px;padding:10px 0;}
+.foot-dvd-col{clear:both;display:none;}
+@media all and (max-width :1024px){
+.footer-col-1,.footer-col-2,.footer-col-3,.footer-col-4{width:50%;}
+.foot-dvd-col{clear:both;display:block;}
+}
+@media all and (max-width :576px){
+.footer-col-1,.footer-col-2,.footer-col-3,.footer-col-4{width:100%;float:none;}
+}
+
+
+/*
+font-family: "Manrope", sans-serif;
+*/
+
+
+/*
+yellow: ffc718
+blue: 144679
+green: 00a651
+sky blue: 45b7e2
+grey: d1d3d4
+light-brown: dcd8be;
+*/

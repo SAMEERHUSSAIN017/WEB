@@ -1,0 +1,54 @@
+body{margin:0;font-family: "Manrope", sans-serif;font-size:18px}
+h1,h2,h3,h4,h5{color:#144679}
+h2,h3,h4,h5{font-weight:700}
+h1{font-size:46px;line-height:62px;font-weight:800;}
+h2{font-size:38px;line-height:54px;}
+h3,h4,h5{font-size:22px;line-height:36px;}
+p{line-height:28px;}
+.intro,.intro-container,.simple-content{height:auto;overflow:hidden;}
+.breadcrumb{width:100%;}
+.breadcrumb ol{list-style-type:none;margin:25px 0}
+.breadcrumb ol li{display:inline;font-size:14px;font-weight:400;}
+.breadcrumb ol li img{width:auto;height:20px;vertical-align:middle;}
+.breadcrumb ol li a{text-decoration:none;color:#000;font-weight:700}
+.breadcrumb ol li a:hover{color:#323232}
+.breadcrumb ol li:after{content:'\203A';margin:0 10px;color:#000}
+.breadcrumb ol li:last-child:after{content:''}
+.intro{width:100%;}
+.intro-container{width:90%;margin:0 auto;padding:50px 0;display:table;background-color:#e6f2f9;border-radius:5px}
+.intro-left,.intro-right{width:49%;display:table-cell;vertical-align:middle;padding:0 50px}
+.intro-right img{width:100%;height:auto;border-radius:150px 0 150px 0}
+.intro-left h2{font-size:26px;line-height:36px;margin:10px 0 0 0;color:#000}
+.simple-content{width:100%;margin:80px 0 50px 0}
+.simple-content p a{color:#00a651;text-decoration:none;}
+.simple-content p a:hover{text-decoration:underline;}
+.simple-content h3,.simple-content h4{color:#000}
+.simple-content p{margin:40px 0}
+.faq h2{font-size:24px;line-height:32px}
+
+@media (min-width: 1300px) {
+.container,.intro-container{width:1200px;}
+}
+@media (max-width: 900px) {
+.intro-right img{border-radius:10px}
+}
+@media (max-width: 800px) {
+.intro{width:100%;background-color:#e6f2f9;padding:0 0 30px 0}
+.intro-container{width:90%;margin:0 auto;padding:50px 0;display:block;border-radius:0;}
+.intro-left,.intro-right{width:100%;display:block;padding:0}
+.intro-right{margin:50px 0 0 0}
+}
+
+/*
+font-family: "Manrope", sans-serif;
+*/
+
+
+/*
+yellow: ffc718
+blue: 144679
+green: 00a651
+sky blue: 45b7e2
+grey: d1d3d4
+light-brown: dcd8be;
+*/

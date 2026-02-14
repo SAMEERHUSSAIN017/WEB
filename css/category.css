@@ -1,0 +1,133 @@
+body{margin:0;font-family: "Manrope", sans-serif;font-size:18px}
+h1,h2,h3,h4,h5{color:#144679}
+h2,h3,h4,h5{font-weight:700}
+h1{font-size:36px;line-height:46px;font-weight:800;}
+h2{font-size:30px;line-height:40px;}
+h3{font-size:22px;line-height:36px;}
+h4,h5{font-size:20px;line-height:34px;}
+p{line-height:28px;}
+p a{color:#144679;text-decoration:none;font-weight:600}
+p a:hover{text-decoration:underline;}
+.intro,.intro-container,.simple-content,.icons,.pro-gal,.pro-hed,.gallery,.gal-col,#quote,.pro-quote,.quote-form{height:auto;overflow:hidden;}
+.breadcrumb{width:100%;}
+.breadcrumb ol{list-style-type:none;margin:25px 0}
+.breadcrumb ol li{display:inline;font-size:14px;font-weight:400;}
+.breadcrumb ol li img{width:auto;height:20px;vertical-align:middle;}
+.breadcrumb ol li a{text-decoration:none;color:#000;font-weight:700}
+.breadcrumb ol li a:hover{color:#323232}
+.breadcrumb ol li:after{content:'\203A';margin:0 10px;color:#000}
+.breadcrumb ol li:last-child:after{content:''}
+.intro{width:100%;}
+.intro-container{width:90%;margin:0 auto;padding:50px 0;display:table;background-color:#d5eefd;border-radius:5px}
+.intro-left,.intro-right{width:49%;display:table-cell;vertical-align:middle;padding:0 50px}
+.intro-left{width:65%;}
+.intro-right{width:34%;}
+.intro-right img{width:100%;height:auto;}
+.intro-left h2{font-size:26px;line-height:36px;margin:10px 0 0 0;color:#000}
+.intro-left p{margin:10px 0 30px 0;}
+.icons{width:100%;text-align:center;margin:30px 0}
+.icon-col{width:21%;display:inline-block;margin:10px 1.5%;vertical-align:top;font-size:16px}
+.icon-col img{width:auto;height:25px;vertical-align:middle;margin:0 5px 0 0}
+.promhed{display:flex;justify-content:center;align-items:center;text-align:center}.promhed:after,.promhed:before{content:'';border-top:2px solid #e8e8e8;margin:0 20px 0 0;flex:1 0 20px}.promhed:after{margin:0 0 0 20px}
+.pro-gal{width:100%;margin:40px 0 65px 0}
+.pro-hed{width:100%;margin:0 auto;text-align:center;}
+.pro-hed p{margin:10px 0 0 0}
+.gallery{width:100%;font-size:0;padding:25px 0 0 0;}
+.gal-col{width:22.25%;margin:25px 1.25% 25px 1.25%;display:inline-block;box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);transition: 0.3s;border-radius:8px;vertical-align:top;}
+.gal-col:hover{box-shadow: 0 6px 12px 0 rgba(0,0,0,0.2);}
+.gal-col img{width:100%;height:auto;}
+.gal-col h3{font-size:18px;line-height:26px}
+.pro-img,.pro-txt{width:100%;}
+.pro-txt{padding:10px 0;text-align:center;background: linear-gradient(109.6deg, rgb(204, 228, 247) 11.2%, rgb(237, 246, 250) 100.2%);}
+#quote{width:100%;margin:0 0 80px 0}
+.pro-quote{width:100%;border-radius:5px;padding:30px 0 50px 0;background-color:#d5eefd}
+.quote-hd{display:inline-block;background-color:#144679;color:#fff;padding:12px 50px;border-radius:0 10px 10px 0;margin:20px 0;font-size:22px;font-weight:600;letter-spacing:0.5px;}
+.quote-form{width:90%;display:table;margin:0 auto;}
+.quote-left,.quote-right{width:49%;display:table-cell;}
+.quote-left{float:left;}
+.quote-right{float:right;}
+.quote-center{width:90%;display:block;text-align:center;margin:30px auto;}
+.quote-center .cta{margin-top:20px;font-size:16px;font-weight:400;padding:16px 28px}
+.quote-form input,.quote-form textarea{width:85%;}
+.quote-form .dimen input{width:35%;}
+.quote-form .dimen select{width:43%;}
+.quote-form select{width:95%}
+.quote-form input,.quote-form select,.quote-form textarea{border:1px solid #a7a7a7;padding:16px 20px;margin:8px 0;border-radius:10px;}
+.quote-form input:focus,.quote-form textarea:focus,.quote-form select:focus{outline:none;border:1px solid #323232;}
+.quote-form textarea{height:210px;font-family: "Manrope", sans-serif;}
+.simple-content{width:100%;margin:80px 0 50px 0}
+.simple-content h2,.cta-content h2{font-size:26px;line-height:38px}
+.simple-content h2,.simple-content h3,.simple-content h4, .cta-content h2, .cta-content h3{color:#000}
+.simple-content p,.cta-content p{margin:15px 0 40px 0}
+.simple-content ul,.simple-content ol{margin:40px 0}
+.simple-content ul{font-weight:700}
+.simple-content ul li span{font-weight:700}
+.simple-content ul,.simple-content ol{padding:0;display:list-item;}
+.simple-content ul li,.simple-content ol li{color:#222222;line-height:26px;list-style-type:circle;margin:0 0 20px 20px;font-weight:400}
+.simple-content ol li{list-style-type:decimal;}
+.simple-content ul li a,.simple-content ol li a{color:#144679;text-decoration:none;font-weight:600}
+.simple-content ul li a:hover,.simple-content ol li a:hover{text-decoration:underline;}
+.cta-content{width:100%;margin:0 0 30px 0;}
+
+
+
+@media (min-width: 1300px) {
+.container,.intro-container{width:1200px;}
+}
+@media (max-width: 1024px) {
+.gal-col{width:30%;margin:25px 1.5% 25px 1.5%;}
+.intro-left,.intro-right{width:49%;}
+}
+@media (max-width: 900px) {
+.intro-right img{border-radius:10px}
+}
+@media (max-width: 800px) {
+.intro{width:100%;background-color:#d5eefd;padding:0 0 30px 0}
+.intro-container{width:90%;margin:0 auto;padding:50px 0;display:block;border-radius:0;}
+.gal-col{width:45%;margin:25px 2.5% 25px 2.5%;}
+.intro-left{width:100%;display:block;padding:0;}
+.intro-right{padding:50px 0 0 0;}
+.intro-right img{width:50%;height:auto;}
+.intro{text-align:center;}
+}
+@media (max-width: 775px) {
+.quote-form .dimen input{width:28%;}
+.quote-form .dimen select{width:40%;}
+.quote-form input,.quote-form textarea{width:75%;}
+.quote-form select{width:90%}
+}
+@media (max-width: 600px) {
+.icon-col{width:45%;margin:15px 1.5%;}
+.quote-form .dimen input{width:80%;}
+.quote-form .dimen select{width:80%;}
+.quote-form input,.quote-form textarea{width:80%;}
+.quote-form select{width:80%}
+.quote-left,.quote-right{width:100%;display:block;}
+}
+@media (max-width: 475px) {
+.gal-col{width:100%;margin:25px 0 25px 0;}
+.pro-txt{padding:20px 0;}
+.intro-right img{width:90%;height:auto;}
+}
+@media (max-width: 300px) {
+.quote-form .dimen input{width:60%;}
+.quote-form .dimen select{width:60%;}
+.quote-form input,.quote-form textarea{width:60%;}
+.quote-form select{width:60%}
+.icon-col{width:90%;margin:15px 1.5%;}
+}
+
+
+/*
+font-family: "Manrope", sans-serif;
+*/
+
+
+/*
+yellow: ffc718
+blue: 144679
+green: 00a651
+sky blue: 45b7e2
+grey: d1d3d4
+light-brown: dcd8be;
+*/
